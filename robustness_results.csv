@@ -1,0 +1,7 @@
+Model,Condition,Accuracy,Precision,Recall
+Linear SVM,clean,0.9269,0.9406,0.9113
+Linear SVM,blur,0.93,0.9226,0.9387
+Linear SVM,noise,0.8519,0.9947,0.7075
+Random Forest,clean,0.9625,0.9793,0.945
+Random Forest,blur,0.9712,0.9748,0.9675
+Random Forest,noise,0.9369,0.9986,0.875
